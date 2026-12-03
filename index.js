@@ -5,7 +5,7 @@ const movies = [
     imdbRating: 8.5,
     director: "Bong Joon Ho",
     stars: ["Song Kang-ho", "Lee Sun-Kyun", "Cho Yeo-jeong"],
-    img: "https://m.media-amazon.com/images/M/MV5BYjk1Y2U4MjQtY2ZiNS00OWQyLWI3MmYtZWUwNmRjYWRiNWNhXkEyXkFqcGc@._V1_.jpg",
+    img: "https://truthout.org/app/uploads/2019/12/2019_1203-parasite-1200x775.jpg",
   },
   {
     name: "Forrest Gump",
@@ -13,7 +13,7 @@ const movies = [
     imdbRating: 8.8,
     director: "Robert Zemeckis",
     stars: ["Tom Hanks", "Robin Wright", "Gary Sinise"],
-    img: "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_.jpg",
+    img: "https://www.wsav.com/wp-content/uploads/sites/75/2024/07/GettyImages-932243080.jpg?strip=1s",
   },
   {
     name: "Hachi: A Dog's Tale",
@@ -21,7 +21,7 @@ const movies = [
     imdbRating: 8.1,
     director: "Lasse Hallström",
     stars: ["Richard Gere", "Joan Allen", "Cary-Hiroyuki Tagawa"],
-    img: "https://m.media-amazon.com/images/M/MV5BNTU5NjYyYTgtZGQ3My00MzRhLThjNGYtZmVjN2JjYjhkMjhhXkEyXkFqcGc@._V1_.jpg",
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmiWh_L8bRHputYMzhAhPsgLjEw1CSZ96MaYAhupB61efuq1LlcXUR6Bs&s=10",
   },
   {
     name: "Breaking Bad",
@@ -29,7 +29,7 @@ const movies = [
     imdbRating: 9.5,
     director: "Vince Gilligan",
     stars: ["Bryan Cranston", "Aaron Paul", "Anna Gunn"],
-    img: "https://m.media-amazon.com/images/M/MV5BMzU5ZGYzNmQtMTdhYy00OGRiLTg0NmQtYjVjNzliZTg1ZGE4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    img: "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/15C4A/production/_104226198_breakingbad.jpg",
   },
   {
     name: "Chernobyl",
@@ -37,7 +37,7 @@ const movies = [
     imdbRating: 9.3,
     director: "Craig Mazin",
     stars: ["Jared Harris", "Jessie Buckley", "Stellan Skarsgård"],
-    img: "https://m.media-amazon.com/images/S/pv-target-images/a184cd3e5b1ef34ffcaa1950324be3fcc050a00d98c5e88a27f90acbcdc2e4cb.jpg",
+    img: "https://live-production.wcms.abc-cdn.net.au/4ca51c82439f601ad80222f0782409d1?impolicy=wcms_crop_resize&cropH=675&cropW=1199&xPos=0&yPos=0&width=862&height=485",
   },
   {
     name: "Pelé",
@@ -53,7 +53,7 @@ const movies = [
     imdbRating: 6.3,
     director: "Anthony Wonke",
     stars: ["Lionel Messi", "Cristiona Ronaldo", "Dolores Aveiro"],
-    img: "https://m.media-amazon.com/images/M/MV5BNzMyMTM1MjQxNF5BMl5BanBnXkFtZTgwMjY4NTE5NjE@._V1_.jpg",
+    img: "https://youth.europa.eu/sites/default/files/nnfe-people/9.jpg",
   },
   {
     name: "Goal! The Dream Begins",
@@ -61,7 +61,7 @@ const movies = [
     imdbRating: 6.7,
     director: ["Mike Jefferies", "Adrian Butchart", "Dick Clement"],
     stars: ["Kuno Becker", "Alessandro Nivola", "Anna Friel"],
-    img: "https://m.media-amazon.com/images/M/MV5BMjAxNDk2Njk1OV5BMl5BanBnXkFtZTcwOTE5MzIzMQ@@._V1_.jpg",
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLlit2DZZy9VdhAWjyNZxd_kCj-g4570VOjpqrfFYpfd0ThX1Tcb0vI7s&s=10",
   },
   {
     name: "Social Network",
@@ -69,7 +69,7 @@ const movies = [
     imdbRating: 7.8,
     director: "David Fincher",
     stars: ["Jesse Eisenberg", "Andrew Garfield", "Justin Timberlake"],
-    img: "https://m.media-amazon.com/images/M/MV5BMjlkNTE5ZTUtNGEwNy00MGVhLThmZjMtZjU1NDE5Zjk1NDZkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbj-3R0xkvGZn2ZH_BZawuHtx-5EV5dYMKeFG3rCczPvsQ_PuKxXuUQZM&s=10",
   },
   {
     name: "Steve Jobs",
@@ -77,7 +77,7 @@ const movies = [
     imdbRating: 7.2,
     director: "Danny Boyle",
     stars: ["Micheal Fassbender", "Kate Winslet", "Seth Rogen"],
-    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTekORXXMoYezRXYUmGanedy6v8bHE7JSroQsXnmOkNrmFYBigEKo_cTD8&s=10",
+    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo0HWZeZZtAYBexd6FkEflXbH4XBPiJvX2uEAARClzxb2z54WTFBm-gLg3&s=10",
   },
 ];
 
@@ -113,5 +113,7 @@ for (let i = 0; i < movies.length; i++) {
 
   container.appendChild(card);
 
-  movieName.classList.add("text-[50px]");
+  movieName.classList.add("text-[50px]", "font-black", "text-black");
+  releasedate.classList.add("text-[20px]", "font-semibold", "text-black");
+  imdb.classList.add("text-[15px]", "font-normal", "");
 }
