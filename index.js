@@ -113,5 +113,5 @@ for (let i = 0; i < movies.length; i++) {
 
   container.appendChild(card);
 
-  movieName.classList.add("");
+  movieName.classList.add("text-[50px]");
 }
